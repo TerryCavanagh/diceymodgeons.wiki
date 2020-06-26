@@ -1,3 +1,3 @@
-Welcome to the diceymodgeons wiki!
+Welcome!
 
-To do: document the mod tool, and all mod related things here
+Dicey Dungeons has a dokuwiki here for all things modding: https://mods.diceydungeons.com/doku.php
